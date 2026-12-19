@@ -4,6 +4,7 @@
 
 <img width="4120" height="2460" alt="01-stens" src="https://github.com/user-attachments/assets/52bf5309-dac1-4e3e-a544-c3817dcc3ee1" />
 <img width="864" height="540" alt="06-opening" src="https://github.com/user-attachments/assets/4a69848b-80bc-4004-8f04-e877ee7baf5c" />
+<img width="1543" height="773" alt="Screenshot_1" src="https://github.com/user-attachments/assets/523c3239-7cc9-44e2-bf3f-e76109153055" />
 
 ## Как устроена запись
 
