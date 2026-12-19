@@ -19,3 +19,7 @@
 
 **Отдельные ссылки на услуги.** Администратор сможет отправить пациенту страницу об имплантации или протезировании. У каждой страницы собственный адрес, заголовок и описание для поиска.
 
+<img width="993" height="2380" alt="screencapture-localhost-5183-services-ispravlenie-prikusa-2026-12-19-08_32_58" src="https://github.com/user-attachments/assets/4810c2ec-7fe3-4ccf-9ca7-342bddf03df3" />
+<img width="993" height="3217" alt="screencapture-localhost-5183-2026-12-19-08_32_25" src="https://github.com/user-attachments/assets/c4178b65-b5ad-4d0f-8e52-9e6226790a5e" />
+<img width="373" height="3775" alt="screencapture-localhost-5183-2026-12-19-08_32_17" src="https://github.com/user-attachments/assets/a050634e-10c8-469b-8621-e50a6953582e" />
+<img width="373" height="3156" alt="screencapture-localhost-5183-services-ispravlenie-prikusa-2026-12-19-08_33_09" src="https://github.com/user-attachments/assets/2365dd8d-1d91-4ba9-8f00-e3752f28c0d7" />
